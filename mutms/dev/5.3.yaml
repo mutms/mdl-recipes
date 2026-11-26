@@ -195,3 +195,11 @@ plugins:
           origin: https://github.com/mutms/moodle-auth_musaml.git
         ref: origin/MOODLE_503_DEV
     localbranch: MOODLE_503_DEV
+  - name: mutms/tool_mureport
+    relpath: public/admin/tool/mureport
+    source:
+      git:
+        remotes:
+          origin: https://github.com/mutms/moodle-tool_mureport.git
+        ref: origin/MOODLE_503_DEV
+    localbranch: MOODLE_503_DEV
